@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="集中する時間と休憩を切り替えられる、シンプルな学習タイマー。今日の目標を決めて、自分のペースで勉強を進めましょう。">
+  <meta name="theme-color" content="#3449b7">
+  <title>Study Rhythm｜学習タイマー</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">メインへ移動</a>
+  <header class="site-header page-width">
+    <a class="brand" href="./" aria-label="Study Rhythm ホーム">
+      <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>Study Rhythm<span class="brand-caption">学習タイマー</span></span>
+    </a>
+    <span class="header-note">自分のペースで、ひと区切り。</span>
+  </header>
+
+  <main id="main" class="page-width">
+    <section class="intro" aria-labelledby="page-heading">
+      <div>
+        <p class="eyebrow">MAKE TIME TO FOCUS</p>
+        <h1 id="page-heading">集中を、小さく<br class="mobile-break">積み重ねる。</h1>
+      </div>
+      <p class="intro-copy">やることをひとつ決めて、タイマーをスタート。<br>集中と休憩を切り替えて、今日の勉強を少しずつ。</p>
+    </section>
+
+    <div class="workspace">
+      <section class="timer-card" aria-labelledby="timer-heading">
+        <div class="card-topline">
+          <h2 id="timer-heading">学習タイマー</h2>
+          <span id="state-label" class="state-label">準備できました</span>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="タイマーのモード">
+          <button class="mode-button selected" id="focus-mode" type="button" aria-pressed="true">集中</button>
+          <button class="mode-button" id="break-mode" type="button" aria-pressed="false">休憩</button>
+        </div>
+
+        <div class="timer-face" id="timer-face">
+          <div class="timer-inner">
+            <p id="mode-label" class="timer-caption">FOCUS TIME</p>
+            <p id="time-display" class="time-display" role="timer" aria-label="残り25分0秒">25:00</p>
+            <p id="timer-hint" class="timer-hint">ひとつのことに、向き合う時間</p>
+          </div>
+        </div>
+
+        <div class="timer-actions">
+          <button class="primary-button" id="start-button" type="button">
+            <span id="start-icon" class="play-icon" aria-hidden="true"></span>
+            <span id="start-label">スタート</span>
+          </button>
+          <button class="reset-button" id="reset-button" type="button">リセット</button>
+        </div>
+        <p id="status-message" class="status-message" role="status" aria-live="polite">準備ができたら、スタートを押してください。</p>
+        <button id="demo-button" class="text-button" type="button">10秒のおためしタイマー</button>
+      </section>
+
+      <aside class="side-panel" aria-label="学習の準備と使い方">
+        <section class="goal-card" aria-labelledby="goal-heading">
+          <div class="small-icon" aria-hidden="true">✎</div>
+          <h2 id="goal-heading">今日のひと区切り</h2>
+          <p class="section-copy">この時間に取り組むことを、ひとつ。</p>
+          <label for="study-goal">学習の目標</label>
+          <input id="study-goal" type="text" maxlength="80" placeholder="例：英単語を20個覚える" autocomplete="off" aria-describedby="save-note">
+          <p id="save-note" class="field-note">目標はこのブラウザーに自動で保存されます。</p>
+          <div class="duration-setting">
+            <label for="focus-duration">集中する時間</label>
+            <div class="select-wrap">
+              <select id="focus-duration" aria-describedby="duration-note">
+                <option value="15">15分 · まずは短めに</option>
+                <option value="25" selected>25分 · いつものペースで</option>
+                <option value="50">50分 · じっくり取り組む</option>
+              </select>
+            </div>
+            <p id="duration-note" class="field-note">変更するとタイマーがリセットされます。</p>
+          </div>
+        </section>
+
+        <section class="guide-card" aria-labelledby="guide-heading">
+          <h2 id="guide-heading">気持ちよく続けるために</h2>
+          <ul class="guide-list">
+            <li><span class="guide-icon" aria-hidden="true">✓</span><div><h3>目標は、ひとつだけ</h3><p>今からやることを決めると、<br>取りかかりやすくなります。</p></div></li>
+            <li><span class="guide-icon pause-guide" aria-hidden="true">Ⅱ</span><div><h3>ひと区切りついたら休憩</h3><p>「休憩」に切り替えて5分間。<br>少し体を伸ばして、リフレッシュ。</p></div></li>
+          </ul>
+          <p class="guide-footnote">タイマーは自動で次のモードに進みません。<br>自分のタイミングで、また始めましょう。</p>
+        </section>
+      </aside>
+    </div>
+
+    <noscript><p class="noscript-message">タイマーを使うには、ブラウザーのJavaScriptを有効にしてください。</p></noscript>
+  </main>
+  <footer class="site-footer page-width"><span>Study Rhythm</span><span>今日も、ひと区切りずつ。</span></footer>
+</body>
+</html>
