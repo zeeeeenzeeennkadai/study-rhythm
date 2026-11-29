@@ -1,6 +1,6 @@
 # Study Rhythm｜学習タイマー
 
-公開ページ：[Study Rhythm｜学習タイマー](https://study-rhythm-20261129.tiledcacao17.chatgpt.site/)
+公開ページ：[Study Rhythm｜学習タイマー](https://zeeeeenzeeennkadai.github.io/study-rhythm/)
 
 HTML、CSS、JavaScriptで制作した、1ページのシンプルな学習タイマーです。
 外部ライブラリやビルドツールは使用していません。
